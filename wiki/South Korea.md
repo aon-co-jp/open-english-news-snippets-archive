@@ -761,3 +761,45 @@ Tags: `South Korea` `2026-11`
 
 - (no items / 記事なし)
 
+### South Korea(検索日時 / searched at: 2026-11-28)
+
+Tags: `South Korea` `2026-11`
+
+- (no items / 記事なし)
+
+### Myanmar (English)(検索日時 / searched at: 2026-11-28)
+
+Tags: `Myanmar (English)` `2026-11`
+
+- (no items / 記事なし)
+
+### Italy (Japanese)(検索日時 / searched at: 2026-11-28)
+
+Tags: `Italy (Japanese)` `2026-11`
+
+- (no items / 記事なし)
+
+### Germany (English)(検索日時 / searched at: 2026-11-28)
+
+Tags: `Germany (English)` `2026-11`
+
+- (no items / 記事なし)
+
+### Germany (Japanese)(検索日時 / searched at: 2026-11-28)
+
+Tags: `Germany (Japanese)` `2026-11`
+
+- (no items / 記事なし)
+
+### Italy (English)(検索日時 / searched at: 2026-11-28)
+
+Tags: `Italy (English)` `2026-11`
+
+- (no items / 記事なし)
+
+### Japan (English)(検索日時 / searched at: 2026-11-28)
+
+Tags: `Japan (English)` `2026-11`
+
+- (no items / 記事なし)
+

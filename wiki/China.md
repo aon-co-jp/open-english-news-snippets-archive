@@ -759,3 +759,21 @@ Tags: `China` `2026-11`
 
 - (no items / 記事なし)
 
+### China(検索日時 / searched at: 2026-11-28)
+
+Tags: `China` `2026-11`
+
+- (no items / 記事なし)
+
+### Afghanistan (Japanese)(検索日時 / searched at: 2026-11-28)
+
+Tags: `Afghanistan (Japanese)` `2026-11`
+
+- (no items / 記事なし)
+
+### Austria (Japanese)(検索日時 / searched at: 2026-11-28)
+
+Tags: `Austria (Japanese)` `2026-11`
+
+- (no items / 記事なし)
+

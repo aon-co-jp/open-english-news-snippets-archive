@@ -1478,3 +1478,33 @@ Tags: `Malaysia` `2026-11`
 
 - (no items / 記事なし)
 
+### Malaysia(検索日時 / searched at: 2026-11-28)
+
+Tags: `Malaysia` `2026-11`
+
+- (no items / 記事なし)
+
+### Brazil (English)(検索日時 / searched at: 2026-11-28)
+
+Tags: `Brazil (English)` `2026-11`
+
+- (no items / 記事なし)
+
+### France (English)(検索日時 / searched at: 2026-11-28)
+
+Tags: `France (English)` `2026-11`
+
+- (no items / 記事なし)
+
+### Afghanistan (English)(検索日時 / searched at: 2026-11-28)
+
+Tags: `Afghanistan (English)` `2026-11`
+
+- (no items / 記事なし)
+
+### Ukraine (Japanese)(検索日時 / searched at: 2026-11-28)
+
+Tags: `Ukraine (Japanese)` `2026-11`
+
+- (no items / 記事なし)
+

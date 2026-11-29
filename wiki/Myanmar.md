@@ -1686,3 +1686,33 @@ Tags: `Germany (English)` `2026-11`
 
 - (no items / 記事なし)
 
+### Myanmar(検索日時 / searched at: 2026-11-28)
+
+Tags: `Myanmar` `2026-11`
+
+- (no items / 記事なし)
+
+### China (English)(検索日時 / searched at: 2026-11-28)
+
+Tags: `China (English)` `2026-11`
+
+- (no items / 記事なし)
+
+### Tajikistan (Japanese)(検索日時 / searched at: 2026-11-28)
+
+Tags: `Tajikistan (Japanese)` `2026-11`
+
+- (no items / 記事なし)
+
+### Switzerland (English)(検索日時 / searched at: 2026-11-28)
+
+Tags: `Switzerland (English)` `2026-11`
+
+- (no items / 記事なし)
+
+### Ukraine (English)(検索日時 / searched at: 2026-11-28)
+
+Tags: `Ukraine (English)` `2026-11`
+
+- (no items / 記事なし)
+

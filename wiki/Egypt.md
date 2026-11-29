@@ -1935,3 +1935,27 @@ Tags: `Egypt` `2026-11`
 
 - (no items / 記事なし)
 
+### Egypt(検索日時 / searched at: 2026-11-28)
+
+Tags: `Egypt` `2026-11`
+
+- (no items / 記事なし)
+
+### Myanmar (Japanese)(検索日時 / searched at: 2026-11-28)
+
+Tags: `Myanmar (Japanese)` `2026-11`
+
+- (no items / 記事なし)
+
+### Russia (Japanese)(検索日時 / searched at: 2026-11-28)
+
+Tags: `Russia (Japanese)` `2026-11`
+
+- (no items / 記事なし)
+
+### Austria (English)(検索日時 / searched at: 2026-11-28)
+
+Tags: `Austria (English)` `2026-11`
+
+- (no items / 記事なし)
+
