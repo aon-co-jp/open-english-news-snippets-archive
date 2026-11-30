@@ -1680,3 +1680,57 @@ Tags: `Afghanistan` `2026-11`
 
 - (no items / 記事なし)
 
+### Afghanistan(検索日時 / searched at: 2026-11-29)
+
+Tags: `Afghanistan` `2026-11`
+
+- (no items / 記事なし)
+
+### Egypt (Japanese)(検索日時 / searched at: 2026-11-29)
+
+Tags: `Egypt (Japanese)` `2026-11`
+
+- (no items / 記事なし)
+
+### Thailand (English)(検索日時 / searched at: 2026-11-29)
+
+Tags: `Thailand (English)` `2026-11`
+
+- (no items / 記事なし)
+
+### Germany (Japanese)(検索日時 / searched at: 2026-11-29)
+
+Tags: `Germany (Japanese)` `2026-11`
+
+- (no items / 記事なし)
+
+### France (Japanese)(検索日時 / searched at: 2026-11-29)
+
+Tags: `France (Japanese)` `2026-11`
+
+- (no items / 記事なし)
+
+### Brazil (English)(検索日時 / searched at: 2026-11-29)
+
+Tags: `Brazil (English)` `2026-11`
+
+- (no items / 記事なし)
+
+### Afghanistan (Japanese)(検索日時 / searched at: 2026-11-29)
+
+Tags: `Afghanistan (Japanese)` `2026-11`
+
+- (no items / 記事なし)
+
+### Ukraine (Japanese)(検索日時 / searched at: 2026-11-29)
+
+Tags: `Ukraine (Japanese)` `2026-11`
+
+- (no items / 記事なし)
+
+### Russia (English)(検索日時 / searched at: 2026-11-29)
+
+Tags: `Russia (English)` `2026-11`
+
+- (no items / 記事なし)
+
