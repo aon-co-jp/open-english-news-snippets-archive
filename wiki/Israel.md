@@ -786,3 +786,21 @@ Tags: `China (Japanese)` `2026-11`
 
 - (no items / 記事なし)
 
+### Israel(検索日時 / searched at: 2026-12-01)
+
+Tags: `Israel` `2026-12`
+
+- (no items / 記事なし)
+
+### Germany (Japanese)(検索日時 / searched at: 2026-12-01)
+
+Tags: `Germany (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Egypt (English)(検索日時 / searched at: 2026-12-01)
+
+Tags: `Egypt (English)` `2026-12`
+
+- (no items / 記事なし)
+

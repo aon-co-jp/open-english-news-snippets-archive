@@ -1740,3 +1740,27 @@ Tags: `Afghanistan` `2026-11`
 
 - (no items / 記事なし)
 
+### Afghanistan(検索日時 / searched at: 2026-12-01)
+
+Tags: `Afghanistan` `2026-12`
+
+- (no items / 記事なし)
+
+### Tajikistan (Japanese)(検索日時 / searched at: 2026-12-01)
+
+Tags: `Tajikistan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Italy (English)(検索日時 / searched at: 2026-12-01)
+
+Tags: `Italy (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Egypt (Japanese)(検索日時 / searched at: 2026-12-01)
+
+Tags: `Egypt (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
