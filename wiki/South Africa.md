@@ -1959,3 +1959,63 @@ Tags: `France (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 
+### South Africa(検索日時 / searched at: 2026-12-07)
+
+Tags: `South Africa` `2026-12`
+
+- (no items / 記事なし)
+
+### Egypt (Japanese)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Egypt (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Ukraine (Japanese)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Ukraine (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Germany (Japanese)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Germany (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Germany (English)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Germany (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Tajikistan (Japanese)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Tajikistan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Iran (English)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Iran (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Russia (Japanese)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Russia (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Tajikistan (English)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Tajikistan (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Italy (Japanese)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Italy (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+

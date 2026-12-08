@@ -1755,3 +1755,75 @@ Tags: `China (English)` `2026-12`
 
 - (no items / 記事なし)
 
+### Brazil(検索日時 / searched at: 2026-12-07)
+
+Tags: `Brazil` `2026-12`
+
+- (no items / 記事なし)
+
+### Japan (English)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Japan (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### South Korea (English)(検索日時 / searched at: 2026-12-07)
+
+Tags: `South Korea (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Afghanistan (English)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Afghanistan (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Russia (English)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Russia (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Brazil (English)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Brazil (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### South Korea (Japanese)(検索日時 / searched at: 2026-12-07)
+
+Tags: `South Korea (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### France (Japanese)(検索日時 / searched at: 2026-12-07)
+
+Tags: `France (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Iran (Japanese)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Iran (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### China (English)(検索日時 / searched at: 2026-12-07)
+
+Tags: `China (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Thailand (English)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Thailand (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### France (English)(検索日時 / searched at: 2026-12-07)
+
+Tags: `France (English)` `2026-12`
+
+- (no items / 記事なし)
+

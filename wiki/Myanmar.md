@@ -1866,3 +1866,99 @@ Tags: `Myanmar` `2026-12`
 
 - (no items / 記事なし)
 
+### Myanmar(検索日時 / searched at: 2026-12-07)
+
+Tags: `Myanmar` `2026-12`
+
+- (no items / 記事なし)
+
+### China (Japanese)(検索日時 / searched at: 2026-12-07)
+
+Tags: `China (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Ukraine (English)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Ukraine (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Austria (Japanese)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Austria (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Taiwan (English)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Taiwan (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Switzerland (Japanese)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Switzerland (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Myanmar (English)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Myanmar (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Italy (English)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Italy (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Afghanistan (Japanese)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Afghanistan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Brazil (Japanese)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Brazil (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Myanmar (Japanese)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Myanmar (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Taiwan (Japanese)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Taiwan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Switzerland (English)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Switzerland (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Austria (English)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Austria (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Thailand (Japanese)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Thailand (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Egypt (English)(検索日時 / searched at: 2026-12-07)
+
+Tags: `Egypt (English)` `2026-12`
+
+- (no items / 記事なし)
+
