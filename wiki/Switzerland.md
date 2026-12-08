@@ -1455,3 +1455,9 @@ Tags: `Myanmar (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 
+### Switzerland(検索日時 / searched at: 2026-12-07)
+
+Tags: `Switzerland` `2026-12`
+
+- (no items / 記事なし)
+

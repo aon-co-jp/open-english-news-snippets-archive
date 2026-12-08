@@ -1772,3 +1772,9 @@ Tags: `Tajikistan` `2026-12`
 
 - (no items / 記事なし)
 
+### Tajikistan(検索日時 / searched at: 2026-12-07)
+
+Tags: `Tajikistan` `2026-12`
+
+- (no items / 記事なし)
+
