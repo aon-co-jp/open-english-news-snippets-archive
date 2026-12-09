@@ -1569,3 +1569,21 @@ Tags: `Taiwan` `2026-12`
 
 - (no items / 記事なし)
 
+### Taiwan(検索日時 / searched at: 2026-12-08)
+
+Tags: `Taiwan` `2026-12`
+
+- (no items / 記事なし)
+
+### Brazil (English)(検索日時 / searched at: 2026-12-08)
+
+Tags: `Brazil (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Ukraine (English)(検索日時 / searched at: 2026-12-08)
+
+Tags: `Ukraine (English)` `2026-12`
+
+- (no items / 記事なし)
+

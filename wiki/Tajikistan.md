@@ -1778,3 +1778,51 @@ Tags: `Tajikistan` `2026-12`
 
 - (no items / 記事なし)
 
+### Tajikistan(検索日時 / searched at: 2026-12-08)
+
+Tags: `Tajikistan` `2026-12`
+
+- (no items / 記事なし)
+
+### Thailand (English)(検索日時 / searched at: 2026-12-08)
+
+Tags: `Thailand (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### France (Japanese)(検索日時 / searched at: 2026-12-08)
+
+Tags: `France (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Egypt (Japanese)(検索日時 / searched at: 2026-12-08)
+
+Tags: `Egypt (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Russia (English)(検索日時 / searched at: 2026-12-08)
+
+Tags: `Russia (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### China (Japanese)(検索日時 / searched at: 2026-12-08)
+
+Tags: `China (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Tajikistan (Japanese)(検索日時 / searched at: 2026-12-08)
+
+Tags: `Tajikistan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### South Korea (English)(検索日時 / searched at: 2026-12-08)
+
+Tags: `South Korea (English)` `2026-12`
+
+- (no items / 記事なし)
+

@@ -2019,3 +2019,21 @@ Tags: `Italy (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 
+### South Africa(検索日時 / searched at: 2026-12-08)
+
+Tags: `South Africa` `2026-12`
+
+- (no items / 記事なし)
+
+### Afghanistan (English)(検索日時 / searched at: 2026-12-08)
+
+Tags: `Afghanistan (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Italy (Japanese)(検索日時 / searched at: 2026-12-08)
+
+Tags: `Italy (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+

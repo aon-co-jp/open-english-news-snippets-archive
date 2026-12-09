@@ -839,3 +839,33 @@ Tags: `South Korea` `2026-12`
 
 - (no items / 記事なし)
 
+### South Korea(検索日時 / searched at: 2026-12-08)
+
+Tags: `South Korea` `2026-12`
+
+- (no items / 記事なし)
+
+### Egypt (English)(検索日時 / searched at: 2026-12-08)
+
+Tags: `Egypt (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Iran (English)(検索日時 / searched at: 2026-12-08)
+
+Tags: `Iran (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Brazil (Japanese)(検索日時 / searched at: 2026-12-08)
+
+Tags: `Brazil (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### China (English)(検索日時 / searched at: 2026-12-08)
+
+Tags: `China (English)` `2026-12`
+
+- (no items / 記事なし)
+

@@ -1406,3 +1406,21 @@ Tags: `Germany` `2026-12`
 
 - (no items / 記事なし)
 
+### Germany(検索日時 / searched at: 2026-12-08)
+
+Tags: `Germany` `2026-12`
+
+- (no items / 記事なし)
+
+### Italy (English)(検索日時 / searched at: 2026-12-08)
+
+Tags: `Italy (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Germany (Japanese)(検索日時 / searched at: 2026-12-08)
+
+Tags: `Germany (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
