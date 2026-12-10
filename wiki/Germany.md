@@ -1424,3 +1424,45 @@ Tags: `Germany (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 
+### Germany(検索日時 / searched at: 2026-12-09)
+
+Tags: `Germany` `2026-12`
+
+- (no items / 記事なし)
+
+### Italy (Japanese)(検索日時 / searched at: 2026-12-09)
+
+Tags: `Italy (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Ukraine (Japanese)(検索日時 / searched at: 2026-12-09)
+
+Tags: `Ukraine (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Myanmar (English)(検索日時 / searched at: 2026-12-09)
+
+Tags: `Myanmar (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Italy (English)(検索日時 / searched at: 2026-12-09)
+
+Tags: `Italy (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Taiwan (Japanese)(検索日時 / searched at: 2026-12-09)
+
+Tags: `Taiwan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Thailand (Japanese)(検索日時 / searched at: 2026-12-09)
+
+Tags: `Thailand (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+

@@ -777,3 +777,27 @@ Tags: `Switzerland (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 
+### United States(検索日時 / searched at: 2026-12-09)
+
+Tags: `United States` `2026-12`
+
+- (no items / 記事なし)
+
+### Tajikistan (Japanese)(検索日時 / searched at: 2026-12-09)
+
+Tags: `Tajikistan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Russia (English)(検索日時 / searched at: 2026-12-09)
+
+Tags: `Russia (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Afghanistan (English)(検索日時 / searched at: 2026-12-09)
+
+Tags: `Afghanistan (English)` `2026-12`
+
+- (no items / 記事なし)
+

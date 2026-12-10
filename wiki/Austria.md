@@ -1312,3 +1312,15 @@ Tags: `Ukraine (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 
+### Austria(検索日時 / searched at: 2026-12-09)
+
+Tags: `Austria` `2026-12`
+
+- (no items / 記事なし)
+
+### Myanmar (Japanese)(検索日時 / searched at: 2026-12-09)
+
+Tags: `Myanmar (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
