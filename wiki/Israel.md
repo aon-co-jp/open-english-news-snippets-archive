@@ -828,3 +828,15 @@ Tags: `China (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 
+### Israel(検索日時 / searched at: 2026-12-11)
+
+Tags: `Israel` `2026-12`
+
+- (no items / 記事なし)
+
+### Myanmar (English)(検索日時 / searched at: 2026-12-11)
+
+Tags: `Myanmar (English)` `2026-12`
+
+- (no items / 記事なし)
+
