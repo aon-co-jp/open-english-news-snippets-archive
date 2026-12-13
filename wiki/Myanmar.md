@@ -1998,3 +1998,9 @@ Tags: `Myanmar` `2026-12`
 
 - (no items / 記事なし)
 
+### Myanmar(検索日時 / searched at: 2026-12-12)
+
+Tags: `Myanmar` `2026-12`
+
+- (no items / 記事なし)
+

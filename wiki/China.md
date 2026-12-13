@@ -843,3 +843,21 @@ Tags: `Thailand (English)` `2026-12`
 
 - (no items / 記事なし)
 
+### China(検索日時 / searched at: 2026-12-12)
+
+Tags: `China` `2026-12`
+
+- (no items / 記事なし)
+
+### Ukraine (Japanese)(検索日時 / searched at: 2026-12-12)
+
+Tags: `Ukraine (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Italy (Japanese)(検索日時 / searched at: 2026-12-12)
+
+Tags: `Italy (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
