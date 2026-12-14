@@ -2340,3 +2340,33 @@ Tags: `France (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 
+### Iran(検索日時 / searched at: 2026-12-13)
+
+Tags: `Iran` `2026-12`
+
+- (no items / 記事なし)
+
+### Myanmar (English)(検索日時 / searched at: 2026-12-13)
+
+Tags: `Myanmar (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Afghanistan (Japanese)(検索日時 / searched at: 2026-12-13)
+
+Tags: `Afghanistan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Switzerland (English)(検索日時 / searched at: 2026-12-13)
+
+Tags: `Switzerland (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Thailand (English)(検索日時 / searched at: 2026-12-13)
+
+Tags: `Thailand (English)` `2026-12`
+
+- (no items / 記事なし)
+

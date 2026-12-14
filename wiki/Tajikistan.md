@@ -1892,3 +1892,27 @@ Tags: `Taiwan (English)` `2026-12`
 
 - (no items / 記事なし)
 
+### Tajikistan(検索日時 / searched at: 2026-12-13)
+
+Tags: `Tajikistan` `2026-12`
+
+- (no items / 記事なし)
+
+### Tajikistan (English)(検索日時 / searched at: 2026-12-13)
+
+Tags: `Tajikistan (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Italy (English)(検索日時 / searched at: 2026-12-13)
+
+Tags: `Italy (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Egypt (English)(検索日時 / searched at: 2026-12-13)
+
+Tags: `Egypt (English)` `2026-12`
+
+- (no items / 記事なし)
+

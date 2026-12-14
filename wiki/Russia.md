@@ -1039,3 +1039,15 @@ Tags: `Iran (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 
+### Russia(検索日時 / searched at: 2026-12-13)
+
+Tags: `Russia` `2026-12`
+
+- (no items / 記事なし)
+
+### Egypt (Japanese)(検索日時 / searched at: 2026-12-13)
+
+Tags: `Egypt (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
