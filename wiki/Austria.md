@@ -1360,3 +1360,15 @@ Tags: `Austria` `2026-12`
 
 - (no items / 記事なし)
 
+### Austria(検索日時 / searched at: 2026-12-14)
+
+Tags: `Austria` `2026-12`
+
+- (no items / 記事なし)
+
+### Italy (English)(検索日時 / searched at: 2026-12-14)
+
+Tags: `Italy (English)` `2026-12`
+
+- (no items / 記事なし)
+

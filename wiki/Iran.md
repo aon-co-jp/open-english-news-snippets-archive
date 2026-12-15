@@ -2370,3 +2370,15 @@ Tags: `Thailand (English)` `2026-12`
 
 - (no items / 記事なし)
 
+### Iran(検索日時 / searched at: 2026-12-14)
+
+Tags: `Iran` `2026-12`
+
+- (no items / 記事なし)
+
+### Brazil (Japanese)(検索日時 / searched at: 2026-12-14)
+
+Tags: `Brazil (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+

@@ -1580,3 +1580,51 @@ Tags: `Malaysia` `2026-12`
 
 - (no items / 記事なし)
 
+### Malaysia(検索日時 / searched at: 2026-12-14)
+
+Tags: `Malaysia` `2026-12`
+
+- (no items / 記事なし)
+
+### Myanmar (English)(検索日時 / searched at: 2026-12-14)
+
+Tags: `Myanmar (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Ukraine (Japanese)(検索日時 / searched at: 2026-12-14)
+
+Tags: `Ukraine (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Ukraine (English)(検索日時 / searched at: 2026-12-14)
+
+Tags: `Ukraine (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Egypt (English)(検索日時 / searched at: 2026-12-14)
+
+Tags: `Egypt (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### China (English)(検索日時 / searched at: 2026-12-14)
+
+Tags: `China (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### China (Japanese)(検索日時 / searched at: 2026-12-14)
+
+Tags: `China (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### South Korea (English)(検索日時 / searched at: 2026-12-14)
+
+Tags: `South Korea (English)` `2026-12`
+
+- (no items / 記事なし)
+
