@@ -1532,3 +1532,15 @@ Tags: `Germany` `2026-12`
 
 - (no items / 記事なし)
 
+### Germany(検索日時 / searched at: 2026-12-15)
+
+Tags: `Germany` `2026-12`
+
+- (no items / 記事なし)
+
+### Myanmar (Japanese)(検索日時 / searched at: 2026-12-15)
+
+Tags: `Myanmar (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
