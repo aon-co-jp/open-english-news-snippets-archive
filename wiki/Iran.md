@@ -2388,3 +2388,45 @@ Tags: `Iran` `2026-12`
 
 - (no items / 記事なし)
 
+### Iran(検索日時 / searched at: 2026-12-16)
+
+Tags: `Iran` `2026-12`
+
+- (no items / 記事なし)
+
+### Iran (English)(検索日時 / searched at: 2026-12-16)
+
+Tags: `Iran (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Iran (Japanese)(検索日時 / searched at: 2026-12-16)
+
+Tags: `Iran (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Tajikistan (English)(検索日時 / searched at: 2026-12-16)
+
+Tags: `Tajikistan (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Taiwan (Japanese)(検索日時 / searched at: 2026-12-16)
+
+Tags: `Taiwan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Austria (Japanese)(検索日時 / searched at: 2026-12-16)
+
+Tags: `Austria (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### South Korea (English)(検索日時 / searched at: 2026-12-16)
+
+Tags: `South Korea (English)` `2026-12`
+
+- (no items / 記事なし)
+

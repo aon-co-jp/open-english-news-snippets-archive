@@ -1928,3 +1928,15 @@ Tags: `Tajikistan` `2026-12`
 
 - (no items / 記事なし)
 
+### Tajikistan(検索日時 / searched at: 2026-12-16)
+
+Tags: `Tajikistan` `2026-12`
+
+- (no items / 記事なし)
+
+### Afghanistan (English)(検索日時 / searched at: 2026-12-16)
+
+Tags: `Afghanistan (English)` `2026-12`
+
+- (no items / 記事なし)
+
