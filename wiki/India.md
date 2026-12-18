@@ -1073,3 +1073,39 @@ Tags: `South Korea (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 
+### India(検索日時 / searched at: 2026-12-17)
+
+Tags: `India` `2026-12`
+
+- (no items / 記事なし)
+
+### France (English)(検索日時 / searched at: 2026-12-17)
+
+Tags: `France (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Ukraine (English)(検索日時 / searched at: 2026-12-17)
+
+Tags: `Ukraine (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Taiwan (Japanese)(検索日時 / searched at: 2026-12-17)
+
+Tags: `Taiwan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Ukraine (Japanese)(検索日時 / searched at: 2026-12-17)
+
+Tags: `Ukraine (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Tajikistan (Japanese)(検索日時 / searched at: 2026-12-17)
+
+Tags: `Tajikistan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+

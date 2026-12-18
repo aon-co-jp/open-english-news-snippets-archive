@@ -2181,3 +2181,21 @@ Tags: `Myanmar (English)` `2026-12`
 
 - (no items / 記事なし)
 
+### South Africa(検索日時 / searched at: 2026-12-17)
+
+Tags: `South Africa` `2026-12`
+
+- (no items / 記事なし)
+
+### Egypt (English)(検索日時 / searched at: 2026-12-17)
+
+Tags: `Egypt (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### South Korea (English)(検索日時 / searched at: 2026-12-17)
+
+Tags: `South Korea (English)` `2026-12`
+
+- (no items / 記事なし)
+

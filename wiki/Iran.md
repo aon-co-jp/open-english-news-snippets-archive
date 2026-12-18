@@ -2430,3 +2430,27 @@ Tags: `South Korea (English)` `2026-12`
 
 - (no items / 記事なし)
 
+### Iran(検索日時 / searched at: 2026-12-17)
+
+Tags: `Iran` `2026-12`
+
+- (no items / 記事なし)
+
+### Thailand (Japanese)(検索日時 / searched at: 2026-12-17)
+
+Tags: `Thailand (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### South Korea (Japanese)(検索日時 / searched at: 2026-12-17)
+
+Tags: `South Korea (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### France (Japanese)(検索日時 / searched at: 2026-12-17)
+
+Tags: `France (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
