@@ -1109,3 +1109,15 @@ Tags: `Tajikistan (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 
+### India(検索日時 / searched at: 2026-12-18)
+
+Tags: `India` `2026-12`
+
+- (no items / 記事なし)
+
+### Japan (English)(検索日時 / searched at: 2026-12-18)
+
+Tags: `Japan (English)` `2026-12`
+
+- (no items / 記事なし)
+
