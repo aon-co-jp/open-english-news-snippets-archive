@@ -1059,3 +1059,33 @@ Tags: `Ukraine` `2026-12`
 
 - (no items / 記事なし)
 
+### Ukraine(検索日時 / searched at: 2026-12-20)
+
+Tags: `Ukraine` `2026-12`
+
+- (no items / 記事なし)
+
+### Iran (Japanese)(検索日時 / searched at: 2026-12-20)
+
+Tags: `Iran (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Russia (Japanese)(検索日時 / searched at: 2026-12-20)
+
+Tags: `Russia (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Taiwan (Japanese)(検索日時 / searched at: 2026-12-20)
+
+Tags: `Taiwan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Italy (Japanese)(検索日時 / searched at: 2026-12-20)
+
+Tags: `Italy (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+

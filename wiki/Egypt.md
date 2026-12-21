@@ -2115,3 +2115,15 @@ Tags: `Egypt` `2026-12`
 
 - (no items / 記事なし)
 
+### Egypt(検索日時 / searched at: 2026-12-20)
+
+Tags: `Egypt` `2026-12`
+
+- (no items / 記事なし)
+
+### Myanmar (English)(検索日時 / searched at: 2026-12-20)
+
+Tags: `Myanmar (English)` `2026-12`
+
+- (no items / 記事なし)
+
