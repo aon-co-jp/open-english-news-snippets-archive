@@ -1982,3 +1982,27 @@ Tags: `Tajikistan` `2026-12`
 
 - (no items / 記事なし)
 
+### Tajikistan(検索日時 / searched at: 2026-12-21)
+
+Tags: `Tajikistan` `2026-12`
+
+- (no items / 記事なし)
+
+### Switzerland (English)(検索日時 / searched at: 2026-12-21)
+
+Tags: `Switzerland (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Germany (Japanese)(検索日時 / searched at: 2026-12-21)
+
+Tags: `Germany (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Egypt (English)(検索日時 / searched at: 2026-12-21)
+
+Tags: `Egypt (English)` `2026-12`
+
+- (no items / 記事なし)
+

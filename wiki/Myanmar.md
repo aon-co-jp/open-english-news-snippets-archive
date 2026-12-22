@@ -2136,3 +2136,15 @@ Tags: `Taiwan (English)` `2026-12`
 
 - (no items / 記事なし)
 
+### Myanmar(検索日時 / searched at: 2026-12-21)
+
+Tags: `Myanmar` `2026-12`
+
+- (no items / 記事なし)
+
+### Austria (English)(検索日時 / searched at: 2026-12-21)
+
+Tags: `Austria (English)` `2026-12`
+
+- (no items / 記事なし)
+
