@@ -1737,3 +1737,21 @@ Tags: `Switzerland` `2026-12`
 
 - (no items / 記事なし)
 
+### Switzerland(検索日時 / searched at: 2026-12-22)
+
+Tags: `Switzerland` `2026-12`
+
+- (no items / 記事なし)
+
+### Egypt (English)(検索日時 / searched at: 2026-12-22)
+
+Tags: `Egypt (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Ukraine (Japanese)(検索日時 / searched at: 2026-12-22)
+
+Tags: `Ukraine (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+

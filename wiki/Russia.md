@@ -1129,3 +1129,27 @@ Tags: `Japan (English)` `2026-12`
 
 - (no items / 記事なし)
 
+### Russia(検索日時 / searched at: 2026-12-22)
+
+Tags: `Russia` `2026-12`
+
+- (no items / 記事なし)
+
+### Afghanistan (Japanese)(検索日時 / searched at: 2026-12-22)
+
+Tags: `Afghanistan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Myanmar (English)(検索日時 / searched at: 2026-12-22)
+
+Tags: `Myanmar (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### China (English)(検索日時 / searched at: 2026-12-22)
+
+Tags: `China (English)` `2026-12`
+
+- (no items / 記事なし)
+
