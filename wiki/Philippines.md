@@ -1474,3 +1474,27 @@ Tags: `Philippines` `2026-12`
 
 - (no items / 記事なし)
 
+### Philippines(検索日時 / searched at: 2026-12-23)
+
+Tags: `Philippines` `2026-12`
+
+- (no items / 記事なし)
+
+### Iran (Japanese)(検索日時 / searched at: 2026-12-23)
+
+Tags: `Iran (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Ukraine (English)(検索日時 / searched at: 2026-12-23)
+
+Tags: `Ukraine (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Germany (Japanese)(検索日時 / searched at: 2026-12-23)
+
+Tags: `Germany (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
