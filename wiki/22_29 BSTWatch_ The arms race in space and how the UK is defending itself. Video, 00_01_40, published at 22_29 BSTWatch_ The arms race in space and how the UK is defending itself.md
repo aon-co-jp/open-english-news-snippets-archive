@@ -1,3 +1,5 @@
+> ※ 本ページの抜粋文は、勉強と記録(バックアップ)のために、各配信元の記事から引用させて頂きました。著作権は各配信元にあります。 / Excerpts are quoted from the original publishers for study and backup purposes. Copyright belongs to each publisher.
+
 ### 22:29 BSTWatch: The arms race in space and how the UK is defending itself. Video, 00:01:40, published at 22:29 BSTWatch: The arms race in space and how the UK is defending itself
 
 Split screen of Jonathan Beale and a satellite in space.

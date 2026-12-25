@@ -1,3 +1,5 @@
+> ※ 本ページの抜粋文は、勉強と記録(バックアップ)のために、各配信元の記事から引用させて頂きました。著作権は各配信元にあります。 / Excerpts are quoted from the original publishers for study and backup purposes. Copyright belongs to each publisher.
+
 ### Malaysia(検索日時 / searched at: 2026-10-01)
 
 Tags: `Malaysia` `2026-10`
@@ -1697,6 +1699,30 @@ Tags: `Malaysia` `2026-12`
 ### Malaysia(検索日時 / searched at: 2026-12-23)
 
 Tags: `Malaysia` `2026-12`
+
+- (no items / 記事なし)
+
+### Malaysia(検索日時 / searched at: 2026-12-24)
+
+Tags: `Malaysia` `2026-12`
+
+- (no items / 記事なし)
+
+### Austria (Japanese)(検索日時 / searched at: 2026-12-24)
+
+Tags: `Austria (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### South Korea (English)(検索日時 / searched at: 2026-12-24)
+
+Tags: `South Korea (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Switzerland (English)(検索日時 / searched at: 2026-12-24)
+
+Tags: `Switzerland (English)` `2026-12`
 
 - (no items / 記事なし)
 

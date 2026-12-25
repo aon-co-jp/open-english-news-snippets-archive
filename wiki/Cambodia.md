@@ -1,3 +1,5 @@
+> ※ 本ページの抜粋文は、勉強と記録(バックアップ)のために、各配信元の記事から引用させて頂きました。著作権は各配信元にあります。 / Excerpts are quoted from the original publishers for study and backup purposes. Copyright belongs to each publisher.
+
 ### Cambodia(検索日時 / searched at: 2026-10-01)
 
 Tags: `Cambodia` `2026-10`
@@ -1618,6 +1620,54 @@ Tags: `Cambodia` `2026-12`
 ### Cambodia(検索日時 / searched at: 2026-12-23)
 
 Tags: `Cambodia` `2026-12`
+
+- (no items / 記事なし)
+
+### Cambodia(検索日時 / searched at: 2026-12-24)
+
+Tags: `Cambodia` `2026-12`
+
+- (no items / 記事なし)
+
+### Egypt (English)(検索日時 / searched at: 2026-12-24)
+
+Tags: `Egypt (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Tajikistan (Japanese)(検索日時 / searched at: 2026-12-24)
+
+Tags: `Tajikistan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Ukraine (Japanese)(検索日時 / searched at: 2026-12-24)
+
+Tags: `Ukraine (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### China (Japanese)(検索日時 / searched at: 2026-12-24)
+
+Tags: `China (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Japan (English)(検索日時 / searched at: 2026-12-24)
+
+Tags: `Japan (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Brazil (Japanese)(検索日時 / searched at: 2026-12-24)
+
+Tags: `Brazil (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Thailand (English)(検索日時 / searched at: 2026-12-24)
+
+Tags: `Thailand (English)` `2026-12`
 
 - (no items / 記事なし)
 

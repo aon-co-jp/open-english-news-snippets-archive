@@ -1,3 +1,5 @@
+> ※ 本ページの抜粋文は、勉強と記録(バックアップ)のために、各配信元の記事から引用させて頂きました。著作権は各配信元にあります。 / Excerpts are quoted from the original publishers for study and backup purposes. Copyright belongs to each publisher.
+
 ### Myanmar(検索日時 / searched at: 2026-10-01)
 
 Tags: `Myanmar` `2026-10`
@@ -2157,6 +2159,30 @@ Tags: `Myanmar` `2026-12`
 ### Myanmar(検索日時 / searched at: 2026-12-23)
 
 Tags: `Myanmar` `2026-12`
+
+- (no items / 記事なし)
+
+### Myanmar(検索日時 / searched at: 2026-12-24)
+
+Tags: `Myanmar` `2026-12`
+
+- (no items / 記事なし)
+
+### Italy (English)(検索日時 / searched at: 2026-12-24)
+
+Tags: `Italy (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Russia (English)(検索日時 / searched at: 2026-12-24)
+
+Tags: `Russia (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Afghanistan (Japanese)(検索日時 / searched at: 2026-12-24)
+
+Tags: `Afghanistan (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 

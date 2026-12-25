@@ -1,3 +1,5 @@
+> ※ 本ページの抜粋文は、勉強と記録(バックアップ)のために、各配信元の記事から引用させて頂きました。著作権は各配信元にあります。 / Excerpts are quoted from the original publishers for study and backup purposes. Copyright belongs to each publisher.
+
 ### France (English)(検索日時 / searched at: 2026-10-01)
 
 Tags: `France (English)` `2026-10`
@@ -1566,6 +1568,24 @@ Tags: `Brazil (Japanese)` `2026-12`
 ### Russia (Japanese)(検索日時 / searched at: 2026-12-23)
 
 Tags: `Russia (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### France(検索日時 / searched at: 2026-12-24)
+
+Tags: `France` `2026-12`
+
+- (no items / 記事なし)
+
+### Iran (English)(検索日時 / searched at: 2026-12-24)
+
+Tags: `Iran (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Tajikistan (English)(検索日時 / searched at: 2026-12-24)
+
+Tags: `Tajikistan (English)` `2026-12`
 
 - (no items / 記事なし)
 

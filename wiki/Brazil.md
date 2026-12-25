@@ -1,3 +1,5 @@
+> ※ 本ページの抜粋文は、勉強と記録(バックアップ)のために、各配信元の記事から引用させて頂きました。著作権は各配信元にあります。 / Excerpts are quoted from the original publishers for study and backup purposes. Copyright belongs to each publisher.
+
 ### Brazil (English)(検索日時 / searched at: 2026-10-01)
 
 Tags: `Brazil (English)` `2026-10`
@@ -2034,6 +2036,12 @@ Tags: `Egypt (English)` `2026-12`
 ### Thailand (English)(検索日時 / searched at: 2026-12-23)
 
 Tags: `Thailand (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Brazil(検索日時 / searched at: 2026-12-24)
+
+Tags: `Brazil` `2026-12`
 
 - (no items / 記事なし)
 

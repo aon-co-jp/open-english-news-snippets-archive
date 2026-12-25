@@ -1,3 +1,5 @@
+> ※ 本ページの抜粋文は、勉強と記録(バックアップ)のために、各配信元の記事から引用させて頂きました。著作権は各配信元にあります。 / Excerpts are quoted from the original publishers for study and backup purposes. Copyright belongs to each publisher.
+
 ### Germany (English)(検索日時 / searched at: 2026-10-01)
 
 Tags: `Germany (English)` `2026-10`
@@ -1643,6 +1645,24 @@ Tags: `Myanmar (English)` `2026-12`
 ### Austria (English)(検索日時 / searched at: 2026-12-23)
 
 Tags: `Austria (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Germany(検索日時 / searched at: 2026-12-24)
+
+Tags: `Germany` `2026-12`
+
+- (no items / 記事なし)
+
+### Myanmar (English)(検索日時 / searched at: 2026-12-24)
+
+Tags: `Myanmar (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Egypt (Japanese)(検索日時 / searched at: 2026-12-24)
+
+Tags: `Egypt (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 

@@ -1,3 +1,5 @@
+> ※ 本ページの抜粋文は、勉強と記録(バックアップ)のために、各配信元の記事から引用させて頂きました。著作権は各配信元にあります。 / Excerpts are quoted from the original publishers for study and backup purposes. Copyright belongs to each publisher.
+
 ### United Kingdom(検索日時 / searched at: 2026-10-01)
 
 Tags: `United Kingdom` `2026-10`
@@ -1109,6 +1111,18 @@ Tags: `France (Japanese)` `2026-12`
 ### United Kingdom(検索日時 / searched at: 2026-12-23)
 
 Tags: `United Kingdom` `2026-12`
+
+- (no items / 記事なし)
+
+### United Kingdom(検索日時 / searched at: 2026-12-24)
+
+Tags: `United Kingdom` `2026-12`
+
+- (no items / 記事なし)
+
+### Switzerland (Japanese)(検索日時 / searched at: 2026-12-24)
+
+Tags: `Switzerland (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 
