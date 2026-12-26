@@ -1001,3 +1001,33 @@ Tags: `China` `2026-12`
 
 - (no items / 記事なし)
 
+### China(検索日時 / searched at: 2026-12-25)
+
+Tags: `China` `2026-12`
+
+- (no items / 記事なし)
+
+### France (English)(検索日時 / searched at: 2026-12-25)
+
+Tags: `France (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Switzerland (Japanese)(検索日時 / searched at: 2026-12-25)
+
+Tags: `Switzerland (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Italy (Japanese)(検索日時 / searched at: 2026-12-25)
+
+Tags: `Italy (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Ukraine (English)(検索日時 / searched at: 2026-12-25)
+
+Tags: `Ukraine (English)` `2026-12`
+
+- (no items / 記事なし)
+

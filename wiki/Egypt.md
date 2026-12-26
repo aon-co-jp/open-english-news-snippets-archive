@@ -2165,3 +2165,21 @@ Tags: `Egypt` `2026-12`
 
 - (no items / 記事なし)
 
+### Egypt(検索日時 / searched at: 2026-12-25)
+
+Tags: `Egypt` `2026-12`
+
+- (no items / 記事なし)
+
+### Germany (Japanese)(検索日時 / searched at: 2026-12-25)
+
+Tags: `Germany (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Myanmar (English)(検索日時 / searched at: 2026-12-25)
+
+Tags: `Myanmar (English)` `2026-12`
+
+- (no items / 記事なし)
+

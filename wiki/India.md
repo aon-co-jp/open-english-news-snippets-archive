@@ -1201,3 +1201,21 @@ Tags: `France (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 
+### India(検索日時 / searched at: 2026-12-25)
+
+Tags: `India` `2026-12`
+
+- (no items / 記事なし)
+
+### South Korea (Japanese)(検索日時 / searched at: 2026-12-25)
+
+Tags: `South Korea (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Iran (English)(検索日時 / searched at: 2026-12-25)
+
+Tags: `Iran (English)` `2026-12`
+
+- (no items / 記事なし)
+

@@ -2327,3 +2327,27 @@ Tags: `South Africa` `2026-12`
 
 - (no items / 記事なし)
 
+### South Africa(検索日時 / searched at: 2026-12-25)
+
+Tags: `South Africa` `2026-12`
+
+- (no items / 記事なし)
+
+### Japan (English)(検索日時 / searched at: 2026-12-25)
+
+Tags: `Japan (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### China (English)(検索日時 / searched at: 2026-12-25)
+
+Tags: `China (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Afghanistan (Japanese)(検索日時 / searched at: 2026-12-25)
+
+Tags: `Afghanistan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+

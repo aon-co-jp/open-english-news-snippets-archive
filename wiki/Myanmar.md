@@ -2186,3 +2186,15 @@ Tags: `Afghanistan (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 
+### Myanmar(検索日時 / searched at: 2026-12-25)
+
+Tags: `Myanmar` `2026-12`
+
+- (no items / 記事なし)
+
+### Italy (English)(検索日時 / searched at: 2026-12-25)
+
+Tags: `Italy (English)` `2026-12`
+
+- (no items / 記事なし)
+
