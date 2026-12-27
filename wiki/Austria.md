@@ -1500,3 +1500,27 @@ Tags: `China (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 
+### Austria(検索日時 / searched at: 2026-12-26)
+
+Tags: `Austria` `2026-12`
+
+- (no items / 記事なし)
+
+### Ukraine (Japanese)(検索日時 / searched at: 2026-12-26)
+
+Tags: `Ukraine (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Iran (Japanese)(検索日時 / searched at: 2026-12-26)
+
+Tags: `Iran (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Myanmar (Japanese)(検索日時 / searched at: 2026-12-26)
+
+Tags: `Myanmar (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+

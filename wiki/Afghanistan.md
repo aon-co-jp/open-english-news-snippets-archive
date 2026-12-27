@@ -1970,3 +1970,21 @@ Tags: `Afghanistan` `2026-12`
 
 - (no items / 記事なし)
 
+### Afghanistan(検索日時 / searched at: 2026-12-26)
+
+Tags: `Afghanistan` `2026-12`
+
+- (no items / 記事なし)
+
+### Tajikistan (Japanese)(検索日時 / searched at: 2026-12-26)
+
+Tags: `Tajikistan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Germany (Japanese)(検索日時 / searched at: 2026-12-26)
+
+Tags: `Germany (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+

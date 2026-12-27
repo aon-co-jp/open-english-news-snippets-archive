@@ -1004,3 +1004,33 @@ Tags: `Russia (English)` `2026-12`
 
 - (no items / 記事なし)
 
+### Israel(検索日時 / searched at: 2026-12-26)
+
+Tags: `Israel` `2026-12`
+
+- (no items / 記事なし)
+
+### Tajikistan (English)(検索日時 / searched at: 2026-12-26)
+
+Tags: `Tajikistan (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Italy (Japanese)(検索日時 / searched at: 2026-12-26)
+
+Tags: `Italy (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### South Korea (Japanese)(検索日時 / searched at: 2026-12-26)
+
+Tags: `South Korea (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Russia (English)(検索日時 / searched at: 2026-12-26)
+
+Tags: `Russia (English)` `2026-12`
+
+- (no items / 記事なし)
+
