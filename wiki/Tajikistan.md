@@ -2104,3 +2104,33 @@ Tags: `Taiwan (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 
+### Tajikistan(検索日時 / searched at: 2026-12-28)
+
+Tags: `Tajikistan` `2026-12`
+
+- (no items / 記事なし)
+
+### Afghanistan (Japanese)(検索日時 / searched at: 2026-12-28)
+
+Tags: `Afghanistan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### France (Japanese)(検索日時 / searched at: 2026-12-28)
+
+Tags: `France (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Tajikistan (Japanese)(検索日時 / searched at: 2026-12-28)
+
+Tags: `Tajikistan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Myanmar (English)(検索日時 / searched at: 2026-12-28)
+
+Tags: `Myanmar (English)` `2026-12`
+
+- (no items / 記事なし)
+
