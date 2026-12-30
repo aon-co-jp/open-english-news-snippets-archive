@@ -2216,3 +2216,33 @@ Tags: `Myanmar` `2026-12`
 
 - (no items / 記事なし)
 
+### Myanmar(検索日時 / searched at: 2026-12-29)
+
+Tags: `Myanmar` `2026-12`
+
+- (no items / 記事なし)
+
+### Thailand (English)(検索日時 / searched at: 2026-12-29)
+
+Tags: `Thailand (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Egypt (Japanese)(検索日時 / searched at: 2026-12-29)
+
+Tags: `Egypt (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Austria (Japanese)(検索日時 / searched at: 2026-12-29)
+
+Tags: `Austria (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Afghanistan (Japanese)(検索日時 / searched at: 2026-12-29)
+
+Tags: `Afghanistan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+

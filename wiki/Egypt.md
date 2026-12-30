@@ -2237,3 +2237,15 @@ Tags: `France (English)` `2026-12`
 
 - (no items / 記事なし)
 
+### Egypt(検索日時 / searched at: 2026-12-29)
+
+Tags: `Egypt` `2026-12`
+
+- (no items / 記事なし)
+
+### Italy (English)(検索日時 / searched at: 2026-12-29)
+
+Tags: `Italy (English)` `2026-12`
+
+- (no items / 記事なし)
+

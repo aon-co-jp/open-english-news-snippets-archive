@@ -2134,3 +2134,21 @@ Tags: `Myanmar (English)` `2026-12`
 
 - (no items / 記事なし)
 
+### Tajikistan(検索日時 / searched at: 2026-12-29)
+
+Tags: `Tajikistan` `2026-12`
+
+- (no items / 記事なし)
+
+### Iran (English)(検索日時 / searched at: 2026-12-29)
+
+Tags: `Iran (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Myanmar (English)(検索日時 / searched at: 2026-12-29)
+
+Tags: `Myanmar (English)` `2026-12`
+
+- (no items / 記事なし)
+

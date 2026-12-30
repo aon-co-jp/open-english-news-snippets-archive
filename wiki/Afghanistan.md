@@ -2006,3 +2006,45 @@ Tags: `Afghanistan` `2026-12`
 
 - (no items / 記事なし)
 
+### Afghanistan(検索日時 / searched at: 2026-12-29)
+
+Tags: `Afghanistan` `2026-12`
+
+- (no items / 記事なし)
+
+### Russia (English)(検索日時 / searched at: 2026-12-29)
+
+Tags: `Russia (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Germany (English)(検索日時 / searched at: 2026-12-29)
+
+Tags: `Germany (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Ukraine (Japanese)(検索日時 / searched at: 2026-12-29)
+
+Tags: `Ukraine (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Switzerland (Japanese)(検索日時 / searched at: 2026-12-29)
+
+Tags: `Switzerland (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Brazil (Japanese)(検索日時 / searched at: 2026-12-29)
+
+Tags: `Brazil (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Ukraine (English)(検索日時 / searched at: 2026-12-29)
+
+Tags: `Ukraine (English)` `2026-12`
+
+- (no items / 記事なし)
+
