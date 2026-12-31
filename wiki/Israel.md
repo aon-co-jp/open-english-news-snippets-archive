@@ -1046,3 +1046,9 @@ Tags: `Israel` `2026-12`
 
 - (no items / 記事なし)
 
+### Israel(検索日時 / searched at: 2026-12-30)
+
+Tags: `Israel` `2026-12`
+
+- (no items / 記事なし)
+
