@@ -1560,3 +1560,15 @@ Tags: `Russia (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 
+### Philippines(検索日時 / searched at: 2026-12-30)
+
+Tags: `Philippines` `2026-12`
+
+- (no items / 記事なし)
+
+### Afghanistan (English)(検索日時 / searched at: 2026-12-30)
+
+Tags: `Afghanistan (English)` `2026-12`
+
+- (no items / 記事なし)
+
