@@ -1267,3 +1267,51 @@ Tags: `India` `2026-12`
 
 - (no items / 記事なし)
 
+### India(検索日時 / searched at: 2026-12-31)
+
+Tags: `India` `2026-12`
+
+- (no items / 記事なし)
+
+### Brazil (English)(検索日時 / searched at: 2026-12-31)
+
+Tags: `Brazil (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Italy (English)(検索日時 / searched at: 2026-12-31)
+
+Tags: `Italy (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Taiwan (English)(検索日時 / searched at: 2026-12-31)
+
+Tags: `Taiwan (English)` `2026-12`
+
+- (no items / 記事なし)
+
+### Switzerland (Japanese)(検索日時 / searched at: 2026-12-31)
+
+Tags: `Switzerland (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Tajikistan (Japanese)(検索日時 / searched at: 2026-12-31)
+
+Tags: `Tajikistan (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### China (Japanese)(検索日時 / searched at: 2026-12-31)
+
+Tags: `China (Japanese)` `2026-12`
+
+- (no items / 記事なし)
+
+### Tajikistan (English)(検索日時 / searched at: 2026-12-31)
+
+Tags: `Tajikistan (English)` `2026-12`
+
+- (no items / 記事なし)
+

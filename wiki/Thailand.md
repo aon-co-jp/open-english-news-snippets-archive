@@ -1476,3 +1476,15 @@ Tags: `Afghanistan (Japanese)` `2026-12`
 
 - (no items / 記事なし)
 
+### Thailand(検索日時 / searched at: 2026-12-31)
+
+Tags: `Thailand` `2026-12`
+
+- (no items / 記事なし)
+
+### Egypt (English)(検索日時 / searched at: 2026-12-31)
+
+Tags: `Egypt (English)` `2026-12`
+
+- (no items / 記事なし)
+
